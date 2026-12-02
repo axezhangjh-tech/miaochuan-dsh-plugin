@@ -1,0 +1,5 @@
+- insert:
+    - id: miaochuan
+      name: miaochuan-dsh-plugin
+      config:
+        apiKey: ''

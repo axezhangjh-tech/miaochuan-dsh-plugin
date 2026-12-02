@@ -1,0 +1,40 @@
+{
+    "description": "\u79d2\u7a7fAI \u89c6\u9891\u6362\u88c5 for DeepSeek Harness \u2014 swap the outfit in a video, list garments, check points",
+    "devDependencies": {
+        "@deepseek-ai/cordis": "4.2.0-alpha.2",
+        "@deepseek-ai/dsh-tools": "0.2.3-alpha.3",
+        "@deepseek-ai/schemastery": "3.20.0-alpha.2",
+        "@types/node": "^24.0.0",
+        "typescript": "^5.9.0"
+    },
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis.patch.yml"
+        }
+    },
+    "engines": {
+        "dsh": ">=0.2.3-alpha.3 <0.3.0"
+    },
+    "files": [
+        "index.js",
+        "cordis.patch.yml",
+        "src/",
+        "tsconfig.json",
+        "skills/",
+        "README.md",
+        "LICENSE"
+    ],
+    "license": "SEE LICENSE IN LICENSE",
+    "main": "index.js",
+    "name": "miaochuan-dsh-plugin",
+    "peerDependencies": {
+        "@deepseek-ai/cordis": ">=4.2.0-alpha.2 <5.0.0",
+        "@deepseek-ai/dsh-tools": ">=0.2.3-alpha.3 <0.3.0",
+        "@deepseek-ai/schemastery": ">=3.20.0-alpha.2 <4.0.0"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.json"
+    },
+    "type": "module",
+    "version": "1.0.0"
+}

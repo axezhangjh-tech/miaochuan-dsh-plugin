@@ -1,0 +1,5 @@
+node_modules/
+build-check/
+SUBMISSION.md
+*.log
+.DS_Store
