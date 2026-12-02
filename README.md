@@ -9,8 +9,10 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:axezhangjh-tech/miaochuan-dsh-plugin
+dsh plugin --profile web add miaochuan-dsh-plugin
 ```
+
+也可以从 GitHub 安装：`dsh plugin --profile web add github:axezhangjh-tech/miaochuan-dsh-plugin`。
 
 装完重启 DSH。
 
