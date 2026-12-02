@@ -3,6 +3,8 @@
 在 DeepSeek Harness（DSH）里直接用秒穿AI 视频换装：给一段视频，选一件衣服换上，拿回成片。不用重拍，不用抠图。
 
 > DSH 插件市场（设置 → 插件市场）由社区 DSH Plugin Hub（dsh-plugin.org）运营，与 DeepSeek AI 无隶属关系。本插件由秒穿AI 官方维护。
+>
+> 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 
 ## 安装
 
